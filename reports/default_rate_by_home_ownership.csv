@@ -1,0 +1,5 @@
+person_home_ownership,loan_count,default_count,default_rate_pct
+MORTGAGE,13367,1687,12.62
+OTHER,106,33,31.13
+OWN,2563,192,7.49
+RENT,16375,5177,31.62

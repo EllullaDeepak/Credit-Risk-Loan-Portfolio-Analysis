@@ -1,0 +1,6 @@
+income_band,loan_count,default_count,default_rate_pct
+100K+,4548,407,8.95
+25K-50K,11002,3208,29.16
+50K-75K,9780,1727,17.66
+75K-100K,4856,532,10.96
+Under 25K,2225,1215,54.61

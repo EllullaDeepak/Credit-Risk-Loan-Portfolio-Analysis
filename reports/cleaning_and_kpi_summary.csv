@@ -1,0 +1,2 @@
+source_rows,exact_duplicate_rows_removed,invalid_age_rows_removed,invalid_employment_length_values_set_missing,cleaned_rows,columns_after_features,defaults,non_defaults,default_rate_pct,average_loan_amount,median_loan_amount,average_annual_income,average_interest_rate_pct_non_null,missing_interest_rate_rows,missing_employment_length_rows,total_loan_amount
+32581,165,5,2,32411,16,7089,25322,21.87,9593.59,8000.0,65897.96,11.02,3094,889,310937900
